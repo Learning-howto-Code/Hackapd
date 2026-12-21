@@ -1,0 +1,37 @@
+{
+    "manufacturer": "Jake Hopkins",
+    "keyboard_name": "jakes_hackpad",
+    "maintainer": "Learning-howto-Code",
+    "bootloader": "rp2040",
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": true,
+        "encoder": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "matrix_pins": {
+        "direct": [["GP29", "GP4", "GP3", "GP2", "GP1"]]
+    },
+    "encoder": {
+        "rotary": [{ "pin_a": "GP27", "pin_b": "GP28" }]
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                { "label": "Enc", "matrix": [0, 0], "x": 0, "y": 0 },
+                { "label": "SW2", "matrix": [0, 1], "x": 1, "y": 0 },
+                { "label": "SW1", "matrix": [0, 2], "x": 2, "y": 0 },
+                { "label": "SW3", "matrix": [0, 3], "x": 0, "y": 1 },
+                { "label": "SW4", "matrix": [0, 4], "x": 1, "y": 1 }
+            ]
+        }
+    },
+    "processor": "RP2040",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x0000",
+        "vid": "0xFEED"
+    }
+    }
